@@ -107,3 +107,23 @@ checksum = "1c7f53542242b05d1fb543d0440a2635"
 [exercises.part06-06_course_grading_part_3]
 id = 272986
 checksum = "748817b63a2d3e137f2a49c7f9fd0021"
+
+[exercises.part06-10_inscription]
+id = 272985
+checksum = "3226ccd3e0eda4c27a834cb9e5614a6e"
+
+[exercises.part06-11_diary]
+id = 272984
+checksum = "ce6205a44c58bd429341d34408a9a7c7"
+
+[exercises.part06-12_filtering_file_contents]
+id = 272993
+checksum = "74706a37234d394df3c884c1cfadf65c"
+
+[exercises.part06-13_store_personal_data]
+id = 272978
+checksum = "02b62d2688636c0b194db22ef615f853"
+
+[exercises.part06-14_course_grading_part_4]
+id = 272979
+checksum = "46181fedd194b0226d5ae01f1b5ab612"
